@@ -1,0 +1,38 @@
+{
+    "users": [
+      {
+        "id": 1,
+        "username": "jaii_coder",
+        "profilePic": "https://i.postimg.cc/rpdCBzBY/jaicoder.jpg"
+      },
+      {
+        "id": 2,
+        "username": "meera_art",
+        "profilePic": "https://i.postimg.cc/YqfXRG7G/meeraarts.jpg"
+      }
+    ],
+    "posts": [
+      {
+        "id": 1,
+        "userId": 1,
+        "image": "https://i.postimg.cc/rsq4wpPh/evngvibes.jpg",
+        "caption": "Beautiful evening vibes 🌇",
+        "likes": 120,
+        "comments": [
+          { "user": "meera_art", "text": "So pretty!" },
+          { "user": "anu_love", "text": "Wow!! 🔥" }
+        ]
+      },
+      {
+        "id": 2,
+        "userId": 2,
+        "image": "https://i.postimg.cc/GhcPcM0k/sunmood.jpg",
+        "caption": "Sunday mood ☕✨",
+        "likes": 87,
+        "comments": [
+          { "user": "jaii_coder", "text": "Love this post 💕" }
+        ]
+      }
+    ]
+  }
+  

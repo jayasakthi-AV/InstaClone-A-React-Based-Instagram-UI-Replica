@@ -1,0 +1,92 @@
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+
+.feed-column {
+  width: 100%;
+  max-width: 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+}
+
+
+
+
+
+.story-username {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #444;
+  text-align: center;
+  max-width: 70px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.your-story {
+  border-color: gray;
+}
+
+
+.post-card {
+  width: 450px;
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+}
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.username {
+  font-weight: bold;
+  font-size: 14px;
+}
+.post-img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+.post-actions {
+  display: flex;
+  gap: 15px;
+  padding: 10px 15px;
+  font-size: 22px;
+}
+.icon {
+  cursor: pointer;
+}
+.likes, .caption, .comments {
+  padding: 0 15px;
+  margin: 5px 0;
+  font-size: 14px;
+}
+.comment-input {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #eee;
+  padding: 10px 15px;
+  outline: none;
+  font-size: 14px;
+  background-color: #fafafa;
+}
+
+
